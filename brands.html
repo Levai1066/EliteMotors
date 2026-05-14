@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover our prestigious automotive brand partners including Ferrari, Lamborghini, Rolls-Royce, and more.">
+  <title>Brands | Elite Motors</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">E</span>
+        <span class="logo-text">Elite<span class="gold">Motors</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="brands.html" class="active">Brands</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="wishlist.html" class="wishlist-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="wishlist-count" id="wishlistCount">0</span>
+        </a>
+        <a href="login.html" class="btn btn-outline">Sign In</a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <h1>Our <span class="gold-gradient">Brands</span></h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 18l6-6-6-6"></path>
+        </svg>
+        <span>Brands</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Brands Content -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Prestigious Partners</span>
+        <h2 class="section-title">World-Class <span class="gold-gradient">Manufacturers</span></h2>
+        <p class="section-subtitle">We partner exclusively with the most prestigious automotive brands in the world</p>
+      </div>
+      
+      <div class="brands-showcase">
+        <!-- Ferrari -->
+        <a href="collection.html?brand=ferrari" class="brand-showcase-card">
+          <div class="brand-showcase-logo">
+            <span>Ferrari</span>
+          </div>
+          <div class="brand-showcase-info">
+            <h3>Ferrari</h3>
+            <p class="brand-country">Maranello, Italy</p>
+            <p class="brand-description">Italian excellence in sports car manufacturing since 1939. Ferrari represents the pinnacle of automotive performance and prestige.</p>
+            <div class="brand-stats">
+              <div class="brand-stat">
+                <span class="brand-stat-value">12</span>
+                <span class="brand-stat-label">Vehicles</span>
+              </div>
+              <div class="brand-stat">
+                <span class="brand-stat-value">1939</span>
+                <span class="brand-stat-label">Founded</span>
+              </div>
+            </div>
+            <span class="brand-link">View Collection <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+
+        <!-- Lamborghini -->
+        <a href="collection.html?brand=lamborghini" class="brand-showcase-card">
+          <div class="brand-showcase-logo">
+            <span>Lamborghini</span>
+          </div>
+          <div class="brand-showcase-info">
+            <h3>Lamborghini</h3>
+            <p class="brand-country">Sant&apos;Agata Bolognese, Italy</p>
+            <p class="brand-description">Bold, extreme, and unmistakable. Lamborghini creates the most dramatic supercars that push the boundaries of design and performance.</p>
+            <div class="brand-stats">
+              <div class="brand-stat">
+                <span class="brand-stat-value">8</span>
+                <span class="brand-stat-label">Vehicles</span>
+              </div>
+              <div class="brand-stat">
+                <span class="brand-stat-value">1963</span>
+                <span class="brand-stat-label">Founded</span>
+              </div>
+            </div>
+            <span class="brand-link">View Collection <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+
+        <!-- Rolls-Royce -->
+        <a href="collection.html?brand=rolls-royce" class="brand-showcase-card">
+          <div class="brand-showcase-logo">
+            <span>Rolls-Royce</span>
+          </div>
+          <div class="brand-showcase-info">
+            <h3>Rolls-Royce</h3>
+            <p class="brand-country">Goodwood, United Kingdom</p>
+            <p class="brand-description">The epitome of luxury motoring. Rolls-Royce handcrafts the world&apos;s most prestigious automobiles for discerning clients worldwide.</p>
+            <div class="brand-stats">
+              <div class="brand-stat">
+                <span class="brand-stat-value">6</span>
+                <span class="brand-stat-label">Vehicles</span>
+              </div>
+              <div class="brand-stat">
+                <span class="brand-stat-value">1906</span>
+                <span class="brand-stat-label">Founded</span>
+              </div>
+            </div>
+            <span class="brand-link">View Collection <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+
+        <!-- Bentley -->
+        <a href="collection.html?brand=bentley" class="brand-showcase-card">
+          <div class="brand-showcase-logo">
+            <span>Bentley</span>
+          </div>
+          <div class="brand-showcase-info">
+            <h3>Bentley</h3>
+            <p class="brand-country">Crewe, United Kingdom</p>
+            <p class="brand-description">Combining luxury with performance since 1919. Bentley creates powerful grand tourers that define sophisticated motoring.</p>
+            <div class="brand-stats">
+              <div class="brand-stat">
+                <span class="brand-stat-value">7</span>
+                <span class="brand-stat-label">Vehicles</span>
+              </div>
+              <div class="brand-stat">
+                <span class="brand-stat-value">1919</span>
+                <span class="brand-stat-label">Founded</span>
+              </div>
+            </div>
+            <span class="brand-link">View Collection <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+
+        <!-- Porsche -->
+        <a href="collection.html?brand=porsche" class="brand-showcase-card">
+          <div class="brand-showcase-logo">
+            <span>Porsche</span>
+          </div>
+          <div class="brand-showcase-info">
+            <h3>Porsche</h3>
+            <p class="brand-country">Stuttgart, Germany</p>
+            <p class="brand-description">German engineering at its finest. Porsche creates sports cars that deliver thrilling performance with everyday usability.</p>
+            <div class="brand-stats">
+              <div class="brand-stat">
+                <span class="brand-stat-value">15</span>
+                <span class="brand-stat-label">Vehicles</span>
+              </div>
+              <div class="brand-stat">
+                <span class="brand-stat-value">1931</span>
+                <span class="brand-stat-label">Founded</span>
+              </div>
+            </div>
+            <span class="brand-link">View Collection <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+
+        <!-- McLaren -->
+        <a href="collection.html?brand=mclaren" class="brand-showcase-card">
+          <div class="brand-showcase-logo">
+            <span>McLaren</span>
+          </div>
+          <div class="brand-showcase-info">
+            <h3>McLaren</h3>
+            <p class="brand-country">Woking, United Kingdom</p>
+            <p class="brand-description">Born from Formula 1. McLaren brings racing technology to the road with lightweight, aerodynamic supercars.</p>
+            <div class="brand-stats">
+              <div class="brand-stat">
+                <span class="brand-stat-value">5</span>
+                <span class="brand-stat-label">Vehicles</span>
+              </div>
+              <div class="brand-stat">
+                <span class="brand-stat-value">1985</span>
+                <span class="brand-stat-label">Founded</span>
+              </div>
+            </div>
+            <span class="brand-link">View Collection <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+
+        <!-- Mercedes-AMG -->
+        <a href="collection.html?brand=mercedes" class="brand-showcase-card">
+          <div class="brand-showcase-logo">
+            <span>Mercedes-AMG</span>
+          </div>
+          <div class="brand-showcase-info">
+            <h3>Mercedes-AMG</h3>
+            <p class="brand-country">Affalterbach, Germany</p>
+            <p class="brand-description">The performance division of Mercedes-Benz. AMG handcrafts high-performance engines and vehicles for driving enthusiasts.</p>
+            <div class="brand-stats">
+              <div class="brand-stat">
+                <span class="brand-stat-value">18</span>
+                <span class="brand-stat-label">Vehicles</span>
+              </div>
+              <div class="brand-stat">
+                <span class="brand-stat-value">1967</span>
+                <span class="brand-stat-label">Founded</span>
+              </div>
+            </div>
+            <span class="brand-link">View Collection <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+
+        <!-- BMW M -->
+        <a href="collection.html?brand=bmw" class="brand-showcase-card">
+          <div class="brand-showcase-logo">
+            <span>BMW M</span>
+          </div>
+          <div class="brand-showcase-info">
+            <h3>BMW M</h3>
+            <p class="brand-country">Munich, Germany</p>
+            <p class="brand-description">The ultimate driving machines. BMW M division creates high-performance vehicles that balance luxury with racing pedigree.</p>
+            <div class="brand-stats">
+              <div class="brand-stat">
+                <span class="brand-stat-value">14</span>
+                <span class="brand-stat-label">Vehicles</span>
+              </div>
+              <div class="brand-stat">
+                <span class="brand-stat-value">1972</span>
+                <span class="brand-stat-label">Founded</span>
+              </div>
+            </div>
+            <span class="brand-link">View Collection <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+
+        <!-- Audi RS -->
+        <a href="collection.html?brand=audi" class="brand-showcase-card">
+          <div class="brand-showcase-logo">
+            <span>Audi RS</span>
+          </div>
+          <div class="brand-showcase-info">
+            <h3>Audi RS</h3>
+            <p class="brand-country">Neckarsulm, Germany</p>
+            <p class="brand-description">Vorsprung durch Technik. Audi RS combines quattro all-wheel drive with cutting-edge technology for exhilarating performance.</p>
+            <div class="brand-stats">
+              <div class="brand-stat">
+                <span class="brand-stat-value">11</span>
+                <span class="brand-stat-label">Vehicles</span>
+              </div>
+              <div class="brand-stat">
+                <span class="brand-stat-value">1994</span>
+                <span class="brand-stat-label">Founded</span>
+              </div>
+            </div>
+            <span class="brand-link">View Collection <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+
+        <!-- Bugatti -->
+        <a href="collection.html?brand=bugatti" class="brand-showcase-card">
+          <div class="brand-showcase-logo">
+            <span>Bugatti</span>
+          </div>
+          <div class="brand-showcase-info">
+            <h3>Bugatti</h3>
+            <p class="brand-country">Molsheim, France</p>
+            <p class="brand-description">Uncompromising excellence. Bugatti creates the world&apos;s fastest and most exclusive hypercars, each a rolling work of art.</p>
+            <div class="brand-stats">
+              <div class="brand-stat">
+                <span class="brand-stat-value">3</span>
+                <span class="brand-stat-label">Vehicles</span>
+              </div>
+              <div class="brand-stat">
+                <span class="brand-stat-value">1909</span>
+                <span class="brand-stat-label">Founded</span>
+              </div>
+            </div>
+            <span class="brand-link">View Collection <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-simple">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">E</span>
+          <span class="logo-text">Elite<span class="gold">Motors</span></span>
+        </a>
+        <p>&copy; 2024 Elite Motors. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

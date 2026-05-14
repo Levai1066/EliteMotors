@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Elite Motors - our story, values, and commitment to automotive excellence.">
+  <title>About Us | Elite Motors</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">E</span>
+        <span class="logo-text">Elite<span class="gold">Motors</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="brands.html">Brands</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+          </svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="wishlist.html" class="wishlist-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="wishlist-count" id="wishlistCount">0</span>
+        </a>
+        <a href="login.html" class="btn btn-outline">Sign In</a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <h1>About <span class="gold-gradient">Elite Motors</span></h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M9 18l6-6-6-6"></path>
+        </svg>
+        <span>About</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Hero -->
+  <section class="section">
+    <div class="container">
+      <div class="about-hero">
+        <div class="about-hero-content">
+          <span class="section-tag">Our Story</span>
+          <h2>A Legacy of <span class="gold-gradient">Excellence</span></h2>
+          <p>Founded in 2009, Elite Motors has grown from a passion project into one of the world&apos;s most prestigious luxury automobile dealerships. Our journey began with a simple belief: that acquiring a luxury vehicle should be an experience as exceptional as the cars themselves.</p>
+          <p>Today, we serve discerning clients across the globe, offering access to the finest automobiles from Ferrari, Lamborghini, Rolls-Royce, Bentley, Porsche, and more. Our team of automotive experts brings decades of combined experience, ensuring every client receives personalized attention and guidance throughout their journey.</p>
+          <div class="hero-stats" style="justify-content: flex-start; margin-top: var(--spacing-xl);">
+            <div class="stat-item" style="text-align: left;">
+              <span class="stat-number">15</span>
+              <span class="stat-label">Years of Excellence</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" style="text-align: left;">
+              <span class="stat-number">5000</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item" style="text-align: left;">
+              <span class="stat-number">50</span>
+              <span class="stat-label">Countries Served</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-hero-image">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80" alt="Luxury showroom">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values Section -->
+  <section class="section" style="background: var(--color-bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Values</span>
+        <h2 class="section-title">What Drives <span class="gold-gradient">Us</span></h2>
+        <p class="section-subtitle">Our commitment to excellence is built on these core principles</p>
+      </div>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3>Integrity</h3>
+          <p>Transparency and honesty in every interaction. We build relationships on trust and deliver on our promises.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+            </svg>
+          </div>
+          <h3>Excellence</h3>
+          <p>We never compromise on quality. Every vehicle, every service, every experience must exceed expectations.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3>Client Focus</h3>
+          <p>Your vision is our priority. We listen, understand, and deliver personalized solutions for every client.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 6v6l4 2"></path>
+            </svg>
+          </div>
+          <h3>Dedication</h3>
+          <p>Available 24/7 because luxury knows no schedule. Our team is always ready to serve your needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Leadership</span>
+        <h2 class="section-title">Meet Our <span class="gold-gradient">Team</span></h2>
+        <p class="section-subtitle">Industry experts dedicated to your automotive journey</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar">JW</div>
+          <h4>Jonathan Walker</h4>
+          <p>Founder &amp; CEO</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">EM</div>
+          <h4>Elena Martinez</h4>
+          <p>Chief Operations Officer</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">MK</div>
+          <h4>Michael Kim</h4>
+          <p>Head of Acquisitions</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">SA</div>
+          <h4>Sophia Anderson</h4>
+          <p>Client Relations Director</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section cta-section">
+    <div class="cta-bg">
+      <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1920&q=80" alt="Luxury car">
+    </div>
+    <div class="cta-overlay"></div>
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Ready to Begin Your <span class="gold-gradient">Journey?</span></h2>
+        <p class="cta-subtitle">Contact our team today and discover the Elite Motors difference.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-primary btn-lg">Get in Touch</a>
+          <a href="collection.html" class="btn btn-glass btn-lg">Browse Collection</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-simple">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">E</span>
+          <span class="logo-text">Elite<span class="gold">Motors</span></span>
+        </a>
+        <p>&copy; 2024 Elite Motors. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
